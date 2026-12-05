@@ -67,10 +67,10 @@ function LocationPage() {
         "image": "https://www.callistoliving.in/Gallary/interior_design_001.jpeg",
         "address": {
           "@type": "PostalAddress",
-          "streetAddress": "FG 1002, Silver Stone, Handewadi Road",
-          "addressLocality": "Handewadi, Pune",
+          "streetAddress": "Nyati Plaza, Shop No. 112, Thite Nagar",
+          "addressLocality": "Kharadi, Pune",
           "addressRegion": "Maharashtra",
-          "postalCode": "412308",
+          "postalCode": "411014",
           "addressCountry": "IN",
         },
         "areaServed": {
@@ -230,7 +230,7 @@ function LocationPage() {
                     Centralized Pune Atelier & Single-Point Accountability
                   </h4>
                   <p className="mt-1.5 text-xs text-[#F3EFE7]/70 leading-relaxed">
-                    Operated directly from our studio on Handewadi Road, Pune (PIN 412308), our in-house makers in stone, metal, and cabinetry oversee every project with dedicated site supervision and transparent milestones.
+                    Operated directly from our studio at Nyati Plaza, Thite Nagar, Kharadi, Pune (PIN 411014), our in-house makers in stone, metal, and cabinetry oversee every project with dedicated site supervision and transparent milestones.
                   </p>
                 </div>
               </div>
@@ -524,7 +524,7 @@ function LocationPage() {
                   </a>
                   <span className="flex items-center gap-2">
                     <MapPin size={14} className="text-[#DE1D25]" />
-                    <span>FG 1002, Silver Stone, Handewadi Rd, Pune</span>
+                    <span>Nyati Plaza, Shop No. 112, Thite Nagar, Kharadi, Pune</span>
                   </span>
                 </div>
               </div>

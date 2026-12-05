@@ -65,7 +65,7 @@ export const LOCATIONS: LocationData[] = [
       alt: "Luxury contemporary living room interior designed with dark marble and warm lighting by Callisto Living",
     },
     editorialNarrative: [
-      "Hadapsar represents one of Pune's most versatile residential epicenters, bridging expansive master-planned townships with standalone villas and modern multi-story residences. Our design studio, established along Handewadi Road, operates directly within this corridor, bringing an architectural sensibility to every interior commission.",
+      "Hadapsar represents one of Pune's most versatile residential epicenters, bridging expansive master-planned townships with standalone villas and modern multi-story residences. Our design studio in Kharadi operates actively across this eastern corridor, bringing an architectural sensibility to every interior commission.",
       "Rather than applying surface-level decoration, our approach sculpts living spaces from structure and light outward. We evaluate spatial circulation, acoustic privacy, and custom material palettes—from fluted walnut veneers to honed Italian marble—ensuring residences feel tranquil, timeless, and effortlessly livable.",
     ],
     verifiedLocalityContext: {
@@ -136,7 +136,7 @@ export const LOCATIONS: LocationData[] = [
       {
         question: "How does Callisto Living manage project execution in Hadapsar?",
         answer:
-          "Our physical atelier is based on Handewadi Road, Hadapsar. We assign a dedicated designer and project lead who coordinates daily on-site work, material deliveries, and artisan craft teams to ensure precise execution.",
+          "Our physical atelier is based at Nyati Plaza, Thite Nagar, Kharadi, serving Hadapsar directly. We assign a dedicated designer and project lead who coordinates daily on-site work, material deliveries, and artisan craft teams to ensure precise execution.",
       },
       {
         question: "Do you handle complete turnkey interiors or only design consultations?",
@@ -250,7 +250,7 @@ export const LOCATIONS: LocationData[] = [
       {
         question: "Can we visit your design studio or material samples in Pune?",
         answer:
-          "Yes. Our atelier is located nearby on Handewadi Road, where clients can review material swatches, marble selections, wood finishes, and custom joinery mockups during their consultation.",
+          "Yes. Our atelier is located right here in Kharadi at Nyati Plaza, Shop No. 112, Thite Nagar, where clients can review material swatches, marble selections, wood finishes, and custom joinery mockups during their consultation.",
       },
       {
         question: "Do you offer warranty on custom woodwork and modular hardware?",
@@ -359,7 +359,7 @@ export const LOCATIONS: LocationData[] = [
       {
         question: "How close is your studio to Magarpatta City?",
         answer:
-          "Our atelier on Handewadi Road is located just 10 minutes from Magarpatta City, enabling our senior project architects to oversee site execution frequently and directly.",
+          "Our atelier at Nyati Plaza in Kharadi is located just 15 minutes from Magarpatta City, enabling our senior project architects to oversee site execution frequently and directly.",
       },
       {
         question: "Do you handle complete bathroom renovations during an interior project?",

@@ -1090,12 +1090,12 @@ export function Contact({ onEnquire }: { onEnquire?: () => void }) {
           <div>
             <p className="eyebrow">Official Address</p>
             <address className="mt-3 not-italic text-sm leading-relaxed text-sand/70">
-              <span className="block font-medium text-sand">FG 1002, Silver Stone</span>
-              Handewadi Road, Handewadi<br />
-              Pune, Maharashtra 412308
+              <span className="block font-medium text-sand">Nyati Plaza, Shop No. 112</span>
+              Thite Nagar, Kharadi<br />
+              Pune, Maharashtra 411014
             </address>
             <a
-              href="https://maps.google.com/?q=Silver+Stone+Handewadi+Road+Handewadi+Pune+412308"
+              href="https://maps.google.com/?q=Nyati+Plaza+Shop+No+112+Thite+Nagar+Kharadi+Pune+Maharashtra+411014"
               target="_blank"
               rel="noopener noreferrer"
               className="mt-3 inline-flex items-center gap-1.5 text-[11px] font-medium uppercase tracking-wider text-gold hover:text-sand transition-colors"

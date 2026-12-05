@@ -100,10 +100,10 @@ function Home() {
         "email": "info@callistoliving.in",
         "address": {
           "@type": "PostalAddress",
-          "streetAddress": "FG 1002, Silver Stone, Handewadi Road",
-          "addressLocality": "Handewadi, Pune",
+          "streetAddress": "Nyati Plaza, Shop No. 112, Thite Nagar",
+          "addressLocality": "Kharadi, Pune",
           "addressRegion": "Maharashtra",
-          "postalCode": "412308",
+          "postalCode": "411014",
           "addressCountry": "IN",
         },
         "areaServed": {
